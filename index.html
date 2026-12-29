@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="ko"><head><meta charset="utf-8"><title>김진종 | AI 영상 제작</title>
 <meta name="description" content="이야기가 있는 AI 영상을 기획부터 편집까지 진행합니다. 광고, 단편영화, 애니메이션, 뮤직비디오">
-<meta name="claude:search" content="영상 포트폴리오 사이트. 보랏빛 저녁 하늘 아래 공연장 불빛이 보이는 첫 화면 아래에 광고, 단편영화, 뮤직비디오, 예고편 영상을 모아 재생한다. 캐리어 광고, 단편영화 스테이, 노코리타 탄산음료 광고, 나의 작은 히어로 뮤직비디오, 노란풍선의 여행 예고편, 턴테이블 광고가 있는 쇼릴, 작품집.">
+<meta name="claude:search" content="영상 포트폴리오 사이트. 보랏빛 저녁 하늘 아래 공연장 불빛이 보이는 첫 화면 아래에 광고, 단편영화, 뮤직비디오, 예고편 영상을 모아 재생한다. 단편영화 스테이, 캐리어 광고, 노코리타 탄산음료 광고, 나의 작은 히어로 뮤직비디오, 노란풍선의 여행 예고편, 턴테이블 광고가 있는 쇼릴, 작품집.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;700&display=swap">
 <style>
@@ -18,22 +18,21 @@ header a{display:inline-flex;align-items:center;min-height:52px;padding:0 28px;b
 header .me{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:0 14px;margin:4px 0 20px}header .me a,header .me a:hover{min-height:44px;padding:0;border-radius:4px;background:none;color:#fff;font-weight:400;text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}
 main{max-width:1120px;margin:auto;padding:24px max(16px,min(5vw,32px)) clamp(48px,7vw,96px);display:grid;grid-template-columns:repeat(12,1fr);gap:clamp(36px,5vw,64px) 24px}
 main>.tall{grid-column:span 5}main>.pair{grid-column:span 7}
+main>.w1{grid-area:1/1/2/8}main>.w2{grid-area:1/8/3/13}main>.w3{grid-area:2/1/3/8;margin-top:calc(40px - clamp(36px,5vw,64px))}
 article video{display:block;width:100%;aspect-ratio:16/9;background:#080716;border-radius:10px}
 .tall video{aspect-ratio:9/16}
 .yt{position:relative;display:block;border-radius:10px;overflow:hidden}.yt img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}.yt svg{position:absolute;inset:0;margin:auto;width:60px}.yt:hover svg{scale:1.08}
 .pair{display:flex;flex-direction:column;gap:40px}
 h2{margin-top:12px;font-size:19px;line-height:1.35}article p{color:#c3b8ea}.meta{font-size:15px}article .desc{margin:10px 0 12px;color:#f2f8ff}dl{display:grid;grid-template-columns:auto 1fr;gap:2px 14px;margin:0;font-size:15px}dt{color:#c3b8ea}dd{margin:0}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-@media(max-width:700px){main{display:flex;flex-direction:column;gap:32px}main,.pair{gap:44px}h1 i{display:none}h1 span{display:block}h1{font-size:38px}}
+@media(max-width:700px){main>.w3{margin-top:0}main{display:flex;flex-direction:column;gap:32px}main,.pair{gap:44px}h1 i{display:none}h1 span{display:block}h1{font-size:38px}}
 </style></head><body>
 <header><img src="media/dusk.jpg" alt="">
 <div><h1>김진종 <i>|</i> <span>AI 영상 제작</span></h1><p class="lead">이야기가 있는 AI 영상을 기획부터 편집까지 진행합니다.</p><p>광고, 단편영화, 애니메이션, 뮤직비디오</p><p class="me"><a href="mailto:kmmm007@naver.com">kmmm007@naver.com</a></p><a href="#work">작품 보기</a></div></header>
 <main id="work">
-<article class="tall"><video src="media/carrier.mp4" poster="media/carrier.jpg" controls playsinline preload="none" aria-label="캐리어"></video><h2>캐리어 OUI</h2><p class="meta">숏폼 광고 · 16초 · 개인 연습작, 가상 브랜드</p><p class="desc">어디 가냐는 질문에 "응" 한마디만 남기고 떠나는 사람의 캐리어 광고.<br>American Tourister 광고의 연출을 참고했고, 타이포그래피와 콜라주, 엔딩은 새로 디자인했습니다.<br>상업적으로 사용하지 않습니다.</p><dl><dt>맡은 일</dt><dd>기획, 타이포그래피, 편집</dd><dt>도구</dt><dd>Kling 4.5, Claude</dd></dl></article>
-<div class="pair">
-<article><a class="yt" href="https://www.youtube.com/watch?v=mr9LiLN_FhE" target="_blank" rel="noopener" aria-label="스테이 유튜브에서 재생"><img src="media/stay.jpg" alt=""><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="32" fill="#ffdca8"/><path d="M26 20v24l20-12z" fill="#0f0e2a"/></svg></a><h2>스테이 (Stay)</h2><p class="meta">단편영화 · 8분 37초 (유튜브에서 재생)</p><p class="desc">꿈을 이룰 계약 편지를 받은 클로이와, 그녀를 붙잡고 싶은 리암의 이야기.<br>과거와 현재의 빛을 다르게 하고, 두 사람이 만든 노래로 시간을 이었습니다.</p><dl><dt>맡은 일</dt><dd>기획, 연출, 편집</dd><dt>도구</dt><dd>Muse Video 2.0, Soul Cinema, Nano Banana, Suno, Claude</dd></dl></article>
-<article><video src="media/soda.mp4" poster="media/soda.jpg" controls playsinline preload="none" aria-label="노코리타"></video><h2>노코리타</h2><p class="meta">탄산음료 광고 · 27초 · 개인 작업, 가상 브랜드</p><p class="desc">긴 설명 없이 해 질 녘 꽃밭의 빛과 바람, 병 따는 소리로 청량함을 전합니다.</p><dl><dt>맡은 일</dt><dd>기획, 연출, 편집</dd><dt>도구</dt><dd>Seedance 2.5, GPT Image, Gemini</dd></dl></article>
-</div>
+<article class="w1"><a class="yt" href="https://www.youtube.com/watch?v=mr9LiLN_FhE" target="_blank" rel="noopener" aria-label="스테이 유튜브에서 재생"><img src="media/stay.jpg" alt=""><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="32" fill="#ffdca8"/><path d="M26 20v24l20-12z" fill="#0f0e2a"/></svg></a><h2>스테이 (Stay)</h2><p class="meta">단편영화 · 8분 37초 (유튜브에서 재생)</p><p class="desc">꿈을 이룰 계약 편지를 받은 클로이와, 그녀를 붙잡고 싶은 리암의 이야기.<br>과거와 현재의 빛을 다르게 하고, 두 사람이 만든 노래로 시간을 이었습니다.</p><dl><dt>맡은 일</dt><dd>기획, 연출, 편집</dd><dt>도구</dt><dd>Muse Video 2.0, Soul Cinema, Nano Banana, Suno, Claude</dd></dl></article>
+<article class="tall w2"><video src="media/carrier.mp4" poster="media/carrier.jpg" controls playsinline preload="none" aria-label="캐리어"></video><h2>캐리어 OUI</h2><p class="meta">숏폼 광고 · 16초 · 개인 연습작, 가상 브랜드</p><p class="desc">어디 가냐는 질문에 "응" 한마디만 남기고 떠나는 사람의 캐리어 광고.<br>American Tourister 광고의 연출을 참고했고, 타이포그래피와 콜라주, 엔딩은 새로 디자인했습니다.<br>상업적으로 사용하지 않습니다.</p><dl><dt>맡은 일</dt><dd>기획, 타이포그래피, 편집</dd><dt>도구</dt><dd>Kling 4.5, Claude</dd></dl></article>
+<article class="w3"><video src="media/soda.mp4" poster="media/soda.jpg" controls playsinline preload="none" aria-label="노코리타"></video><h2>노코리타</h2><p class="meta">탄산음료 광고 · 27초 · 개인 작업, 가상 브랜드</p><p class="desc">긴 설명 없이 해 질 녘 꽃밭의 빛과 바람, 병 따는 소리로 청량함을 전합니다.</p><dl><dt>맡은 일</dt><dd>기획, 연출, 편집</dd><dt>도구</dt><dd>Seedance 2.5, GPT Image, Gemini</dd></dl></article>
 <div class="pair">
 <article><a class="yt" href="https://www.youtube.com/watch?v=9h77JJE8f1I" target="_blank" rel="noopener" aria-label="나의 작은 히어로 유튜브에서 재생"><img src="media/mv-yt.jpg" alt=""><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="32" fill="#ffdca8"/><path d="M26 20v24l20-12z" fill="#0f0e2a"/></svg></a><h2>나의 작은 히어로 (Ordinary Now)</h2><p class="meta">뮤직비디오 · 3분 42초 (유튜브에서 재생)</p><p class="desc">히어로가 되고 싶던 아홉 살의 나와, 평범한 직장인이 된 스물여덟의 내가 다시 만납니다.<br>같은 자세의 아이와 어른을 박자에 맞춰 겹쳐 두 시절을 이었습니다.</p><dl><dt>맡은 일</dt><dd>기획, 연출, 편집</dd><dt>도구</dt><dd>Seedance 2.5, Seedream 5.5, Suno, After Effects</dd></dl></article>
 <article><video src="media/balloon.mp4" poster="media/balloon.jpg" controls playsinline preload="none" aria-label="노란풍선의 여행"></video><h2>노란풍선의 여행</h2><p class="meta">예고편 · 1분 49초</p><p class="desc">아이가 놓친 노란 풍선의 눈으로 도시의 작고 사소한 하루를 내려다봅니다.<br>클레이 미니어처 세계를 처음부터 끝까지 같은 모습으로 유지했습니다.</p><dl><dt>맡은 일</dt><dd>기획, 연출, 편집</dd><dt>도구</dt><dd>Seedance 2.5, GPT Image, Suno, Fish Audio, Claude</dd></dl></article>
