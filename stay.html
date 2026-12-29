@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="ko"><head><meta charset="utf-8"><title>스테이 제작 과정 | 김진종</title>
+<meta name="description" content="단편영화 스테이의 제작 과정. 영상 119번 생성, 약 22분 분량에서 골라 8분 37초로 완성.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;700&display=swap">
 <style>
@@ -14,10 +15,46 @@ a{color:#ffdca8}.back{display:inline-flex;align-items:center;min-height:44px;mar
 img{display:block;width:100%;height:auto;border-radius:10px}
 .btn{display:inline-flex;align-items:center;min-height:50px;margin-top:22px;padding:0 26px;border-radius:99px;background:#ffdca8;color:#0f0e2a;font-weight:700;text-decoration:none}.btn:hover{background:#fff0d6}
 section{margin-top:56px}section h2{margin-bottom:12px;font-size:24px;line-height:1.35}section p+p{margin-top:12px}section img{margin-top:20px}
+.sum{margin-top:18px;font-size:20px;font-weight:700;line-height:1.5}
+dl{display:grid;grid-template-columns:auto 1fr;gap:12px 18px;margin:0}p+dl{margin-top:20px}dt{color:#c3b8ea;font-weight:700}dt.fix{color:#ffdca8}dd{margin:0}
 </style></head><body><div class="wrap">
 <a class="back" href="./#work">작품 목록으로</a>
 <img src="media/stay.jpg" alt="스테이 포스터: 무대를 바라보는 두 사람의 뒷모습">
 <h1>스테이 제작 과정</h1><p class="meta">단편영화 · 8분 37초 · 기획, 연출, 편집</p>
+<p class="sum">영상 119번 생성 · 약 22분 분량에서 골라 8분 37초로 완성</p>
 <a class="btn" href="https://www.youtube.com/watch?v=mr9LiLN_FhE" target="_blank" rel="noopener">유튜브에서 영상 보기</a>
-<!-- 본문 -->
+<section><h2>1. 이야기</h2>
+<p>장면마다 시점과 대사, 음악이 들어갈 자리를 표로 정리하고 시작했습니다.</p>
+<p>클로이가 음반사와 계약하면 떠나야 한다는 소식을 전할 때는, 말하는 클로이보다 듣는 리암의 얼굴을 오래 보여 줍니다. 축하해야 하지만 붙잡고 싶은 마음은 듣는 얼굴에서 더 잘 보인다고 생각했습니다.</p>
+</section>
+<section><h2>2. 인물과 배경</h2>
+<p>머리 길이와 수염, 옷을 다르게 해서 한눈에 과거와 현재를 알 수 있게 했습니다. 색감도 현재는 차분하고 차갑게, 과거는 따뜻하게 잡았습니다.</p>
+<dl><dt>문제</dt><dd>장면이 바뀌면 인물의 얼굴과 옷, 공간, 빛이 앞뒤와 달라질 때가 있었습니다.</dd>
+<dt class="fix">개선</dt><dd>어긋난 이유를 찾아 참고 이미지와 프롬프트를 고친 뒤 다시 생성했고, 편집으로 고칠 수 있는 부분은 편집에서 해결했습니다. 이 과정을 반복해 여러 장면을 하나의 이야기로 이었습니다.</dd>
+</dl>
+</section>
+<section><h2>3. 카메라</h2>
+<dl><dt>문제</dt><dd>복잡한 카메라 움직임은 글만으로 전하기 어려웠습니다.</dd>
+<dt class="fix">개선</dt><dd>Claude로 간단한 3D 프리비즈 화면을 만들어 카메라와 인물의 위치를 먼저 보여 줬습니다. 표정과 감정은 글로 전달했습니다.</dd>
+</dl>
+</section>
+<section><h2>4. 참고 이미지</h2>
+<dl><dt>문제</dt><dd>연기하는 사진을 넣으면 AI가 구도까지 그대로 따라 했습니다.</dd>
+<dt class="fix">개선</dt><dd>인물은 단색 배경 사진, 장소는 사람 없는 사진으로 나눠 넣었습니다.</dd>
+</dl>
+</section>
+<section><h2>5. 긴 대화 장면</h2>
+<dl><dt>문제</dt><dd>마당에서 편지를 전하는 장면을 길게 만들자 구도와 흐름이 어색했습니다.</dd>
+<dt class="fix">개선</dt><dd>11개의 짧은 컷으로 나눠, 말하는 얼굴과 듣는 얼굴을 따로 다듬었습니다.</dd>
+</dl>
+</section>
+<section><h2>6. 목소리와 노래</h2>
+<dl><dt>문제</dt><dd>대사가 기계처럼 들렸고, 노래와 입 모양이 맞지 않았습니다.</dd>
+<dt class="fix">개선</dt><dd>대사는 자연스럽게 나온 목소리를 기준으로 삼았습니다. 노래는 목소리만 분리해 들려주고, 입이 잘 보이는 가까운 구도로 다시 만들었습니다.</dd>
+</dl>
+</section>
+<section><h2>7. 편집</h2>
+<p>화면이 서서히 겹치는 효과는 과거와 현재를 오갈 때만 썼습니다.</p>
+<p>처음 과거로 넘어가는 장면은 효과 없이, 카메라가 리암의 뒷머리를 지나 화면이 가려지는 순간에 시간을 바꿨습니다.</p>
+</section>
 </div></body></html>
