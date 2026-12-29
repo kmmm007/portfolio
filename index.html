@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><title>영상 포트폴리오</title>
+<meta name="claude:search" content="영상 포트폴리오 사이트. 보랏빛 저녁 하늘 아래 공연장 불빛이 보이는 첫 화면 아래에 광고, 단편영화, 뮤직비디오, 예고편 영상을 모아 재생한다. 캐리어 광고, 단편영화 스테이, 노코리타 탄산음료 광고, 나의 작은 히어로 뮤직비디오, 노란풍선의 여행 예고편, 턴테이블 광고가 있는 쇼릴, 작품집.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;700&display=swap">
+<style>
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;background:#0f0e2a}
+body{margin:0;color-scheme:dark;background:#0f0e2a;color:#f2f8ff;font:16px/1.6 "IBM Plex Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif;overflow-x:clip;word-break:keep-all}
+h1,h2,p{margin:0}h1{font-size:clamp(40px,7vw,52px);line-height:1.1}
+:focus-visible{outline:3px solid #ffdca8;outline-offset:3px}
+header{position:relative;min-height:min(88vh,860px);display:flex;align-items:center;overflow:hidden;background:#3b4595;color:#fff}
+header img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 100%}
+header div{position:relative;z-index:1;width:100%;max-width:1304px;margin:auto;padding:0 max(16px,min(5vw,32px)) clamp(60px,12vh,120px)}
+header{text-align:center}header::after{content:"";position:absolute;inset:auto 0 0;height:90px;background:linear-gradient(#0f0e2a00,#0f0e2a)}header p{margin:12px 0 26px;font-size:18px}
+header a{display:inline-flex;align-items:center;min-height:52px;padding:0 28px;border-radius:99px;background:#ffdca8;color:#0f0e2a;font-weight:700;text-decoration:none}header a:hover{background:#fff0d6}
+header .me{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:0 14px;margin:-14px 0 22px}header .me a,header .me a:hover{min-height:44px;padding:0;border-radius:4px;background:none;color:#fff;font-weight:400;text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}
+main{max-width:1120px;margin:auto;padding:24px max(16px,min(5vw,32px)) clamp(48px,7vw,96px);display:grid;grid-template-columns:repeat(12,1fr);gap:clamp(36px,5vw,64px) 24px}
+main>.tall{grid-column:span 5}main>.pair{grid-column:span 7}
+article video{display:block;width:100%;aspect-ratio:16/9;background:#080716;border-radius:10px}
+.tall video{aspect-ratio:9/16}
+.yt{position:relative;display:block;border-radius:10px;overflow:hidden}.yt img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}.yt svg{position:absolute;inset:0;margin:auto;width:60px}.yt:hover svg{scale:1.08}
+.pair{display:flex;flex-direction:column;justify-content:space-between;gap:28px}
+h2{margin-top:12px;font-size:19px;line-height:1.35}article p{color:#c3b8ea}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media(max-width:700px){main{display:flex;flex-direction:column;gap:32px}.pair{gap:32px}h2{font-size:17px}}
+</style></head><body>
+<header><img src="media/dusk.jpg" alt="">
+<div><h1>영상 포트폴리오</h1><p>광고, 단편영화, 뮤직비디오, 예고편</p><p class="me"><b>김진종</b><a href="mailto:kmmm007@naver.com">kmmm007@naver.com</a></p><a href="#work">작품 보기</a></div></header>
+<main id="work">
+<article class="tall"><video src="media/carrier.mp4" poster="media/carrier.jpg" controls playsinline preload="none" aria-label="캐리어"></video><h2>캐리어</h2><p>숏폼 광고, 16초</p></article>
+<div class="pair">
+<article><a class="yt" href="https://www.youtube.com/watch?v=mr9LiLN_FhE" target="_blank" rel="noopener" aria-label="스테이 유튜브에서 재생"><img src="media/stay.jpg" alt=""><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="32" fill="#ffdca8"/><path d="M26 20v24l20-12z" fill="#0f0e2a"/></svg></a><h2>스테이 (Stay)</h2><p>단편영화, 8분 37초 (유튜브에서 재생)</p></article>
+<article><video src="media/soda.mp4" poster="media/soda.jpg" controls playsinline preload="none" aria-label="노코리타"></video><h2>노코리타</h2><p>탄산음료 숏광고, 27초</p></article>
+</div>
+<div class="pair">
+<article><a class="yt" href="https://www.youtube.com/watch?v=9h77JJE8f1I" target="_blank" rel="noopener" aria-label="나의 작은 히어로 유튜브에서 재생"><img src="media/mv-yt.jpg" alt=""><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="32" fill="#ffdca8"/><path d="M26 20v24l20-12z" fill="#0f0e2a"/></svg></a><h2>나의 작은 히어로 (Ordinary Now)</h2><p>뮤직비디오, 3분 42초 (유튜브에서 재생)</p></article>
+<article><video src="media/balloon.mp4" poster="media/balloon.jpg" controls playsinline preload="none" aria-label="노란풍선의 여행"></video><h2>노란풍선의 여행</h2><p>예고편, 1분 49초</p></article>
+</div>
+<article class="tall"><video src="media/turntable.mp4" poster="media/turntable.jpg" controls playsinline preload="none" aria-label="턴테이블"></video><h2>턴테이블</h2><p>숏폼 광고, 20초</p></article>
+</main>
+<script>{
+const all=[...document.querySelectorAll('main video')];
+for(const v of all){
+  v.onplay=()=>all.forEach(o=>o!==v&&o.pause());   // 하나만 재생
+  // 중간 이동이 안 되는 서버라면 뒤에서 통째로 받아 바꿔 끼움
+  v.addEventListener('playing',async()=>{const s=v.seekable;if(s.length&&s.end(s.length-1)>v.duration*.9)return;
+    try{const r=await fetch(v.getAttribute('src'),{cache:'no-store'});if(!r.ok)return;const b=await r.blob(),t=v.currentTime,on=!v.paused;
+    v.src=URL.createObjectURL(b);v.addEventListener('loadedmetadata',()=>{v.currentTime=t;if(on)v.play().catch(()=>{})},{once:true});v.load()}catch{}},{once:true});
+}
+}</script></body></html>
