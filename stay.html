@@ -17,6 +17,7 @@ img{display:block;width:100%;height:auto;border-radius:10px}
 section{margin-top:56px}section h2{margin-bottom:12px;font-size:24px;line-height:1.35}section p+p{margin-top:12px}section img{margin-top:20px}
 .sum{margin-top:18px;font-size:20px;font-weight:700;line-height:1.5}
 dl{display:grid;grid-template-columns:auto 1fr;gap:12px 18px;margin:0}p+dl{margin-top:20px}dt{color:#c3b8ea;font-weight:700}dt.fix{color:#ffdca8}dd{margin:0}
+.shot{display:block;margin-top:20px}.shot img{margin-top:0}.shot+dl{margin-top:24px}
 </style></head><body><div class="wrap">
 <a class="back" href="./#work">작품 목록으로</a>
 <img src="media/stay.jpg" alt="스테이 포스터: 무대를 바라보는 두 사람의 뒷모습">
@@ -25,33 +26,39 @@ dl{display:grid;grid-template-columns:auto 1fr;gap:12px 18px;margin:0}p+dl{margi
 <a class="btn" href="https://www.youtube.com/watch?v=mr9LiLN_FhE" target="_blank" rel="noopener">유튜브에서 영상 보기</a>
 <section><h2>1. 이야기</h2>
 <p>장면마다 시점과 대사, 음악이 들어갈 자리를 표로 정리하고 시작했습니다.</p>
-<p>클로이가 음반사와 계약하면 떠나야 한다는 소식을 전할 때는, 말하는 클로이보다 듣는 리암의 얼굴을 오래 보여 줍니다. 축하해야 하지만 붙잡고 싶은 마음은 듣는 얼굴에서 더 잘 보인다고 생각했습니다.</p>
+<p>클로이가 음반사와 계약하면 떠나야 한다는 소식을 전한 뒤에는, 리암의 얼굴을 더 오래 보여 줍니다. 축하해야 하지만 붙잡고 싶은 마음은 소식을 들은 얼굴에서 더 잘 보인다고 생각했습니다.</p>
 </section>
 <section><h2>2. 인물과 배경</h2>
 <p>머리 길이와 수염, 옷을 다르게 해서 한눈에 과거와 현재를 알 수 있게 했습니다. 색감도 현재는 차분하고 차갑게, 과거는 따뜻하게 잡았습니다.</p>
+<a class="shot" href="media/stay-2-time.jpg" target="_blank" rel="noopener"><img src="media/stay-2-time.jpg" width="1640" height="521" loading="lazy" alt="과거와 현재의 리암 비교: 과거는 짧은 머리와 데님 재킷, 따뜻한 색. 현재는 긴 머리와 남색 재킷, 차가운 색"></a>
 <dl><dt>문제</dt><dd>장면이 바뀌면 인물의 얼굴과 옷, 공간, 빛이 앞뒤와 달라질 때가 있었습니다.</dd>
 <dt class="fix">개선</dt><dd>어긋난 이유를 찾아 참고 이미지와 프롬프트를 고친 뒤 다시 생성했고, 편집으로 고칠 수 있는 부분은 편집에서 해결했습니다. 이 과정을 반복해 여러 장면을 하나의 이야기로 이었습니다.</dd>
 </dl>
+<a class="shot" href="media/stay-2-fix.jpg" target="_blank" rel="noopener"><img src="media/stay-2-fix.jpg" width="1640" height="521" loading="lazy" alt="전후 비교: 금발로 달라졌던 클로이의 머리색을 앞뒤 장면과 같은 갈색으로 맞춤"></a>
 </section>
 <section><h2>3. 카메라</h2>
 <dl><dt>문제</dt><dd>복잡한 카메라 움직임은 글만으로 전하기 어려웠습니다.</dd>
 <dt class="fix">개선</dt><dd>Claude로 간단한 3D 프리비즈 화면을 만들어 카메라와 인물의 위치를 먼저 보여 줬습니다. 표정과 감정은 글로 전달했습니다.</dd>
 </dl>
+<a class="shot" href="media/stay-3-camera.jpg" target="_blank" rel="noopener"><img src="media/stay-3-camera.jpg" width="1640" height="592" loading="lazy" alt="3D 프리비즈 네 장면과 같은 구도로 완성한 장면 네 개"></a>
 </section>
 <section><h2>4. 참고 이미지</h2>
-<dl><dt>문제</dt><dd>연기하는 사진을 넣으면 AI가 구도까지 그대로 따라 했습니다.</dd>
-<dt class="fix">개선</dt><dd>인물은 단색 배경 사진, 장소는 사람 없는 사진으로 나눠 넣었습니다.</dd>
+<dl><dt>문제</dt><dd>인물 사진 뒤에 거실이 보이면, 마당 장면인데도 배경이 실내로 바뀌었습니다.</dd>
+<dt class="fix">개선</dt><dd>인물은 배경을 지운 사진, 장소는 사람 없는 사진으로 나눠 넣었습니다.</dd>
 </dl>
+<a class="shot" href="media/stay-4-reference.jpg" target="_blank" rel="noopener"><img src="media/stay-4-reference.jpg" width="1640" height="1058" loading="lazy" alt="전후 비교: 거실이 보이는 얼굴 사진을 넣자 마당 장면이 실내로 바뀌었고, 배경을 지운 얼굴과 빈 마당 사진을 넣자 마당으로 이어짐"></a>
 </section>
 <section><h2>5. 긴 대화 장면</h2>
 <dl><dt>문제</dt><dd>마당에서 편지를 전하는 장면을 길게 만들자 구도와 흐름이 어색했습니다.</dd>
 <dt class="fix">개선</dt><dd>11개의 짧은 컷으로 나눠, 말하는 얼굴과 듣는 얼굴을 따로 다듬었습니다.</dd>
 </dl>
+<a class="shot" href="media/stay-5-dialogue.jpg" target="_blank" rel="noopener"><img src="media/stay-5-dialogue.jpg" width="1640" height="1150" loading="lazy" alt="전후 비교: 한 번에 길게 만든 마당 장면과 11개의 컷으로 나눈 장면"></a>
 </section>
 <section><h2>6. 목소리와 노래</h2>
 <dl><dt>문제</dt><dd>대사가 기계처럼 들렸고, 노래와 입 모양이 맞지 않았습니다.</dd>
 <dt class="fix">개선</dt><dd>대사는 자연스럽게 나온 목소리를 기준으로 삼았습니다. 노래는 목소리만 분리해 들려주고, 입이 잘 보이는 가까운 구도로 다시 만들었습니다.</dd>
 </dl>
+<a class="shot" href="media/stay-6-song.jpg" target="_blank" rel="noopener"><img src="media/stay-6-song.jpg" width="1640" height="521" loading="lazy" alt="전후 비교: 멀어서 입이 안 보이던 공연 장면과 노래와 입 모양을 맞춘 가까운 구도"></a>
 </section>
 <section><h2>7. 편집</h2>
 <p>화면이 서서히 겹치는 효과는 과거와 현재를 오갈 때만 썼습니다.</p>
